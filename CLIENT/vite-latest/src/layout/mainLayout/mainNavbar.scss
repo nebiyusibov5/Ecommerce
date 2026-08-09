@@ -1,0 +1,36 @@
+header {
+  nav {
+    position: relative;
+    background: linear-gradient(45deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    background-size: 100% 100%;
+    animation: gradient-rotation 8s ease alternate infinite;
+    overflow: hidden;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    font-size: 25px;
+    .navbar_left {
+        p{
+            a{
+                color: white;
+            }
+        }
+    }
+    .navbar_right {
+      display: flex;
+      justify-content: space-around;
+      max-width: 500px;
+      width: 100%;
+      li{
+        a{
+            color: white;
+        }
+      };
+      .auth{
+        border: 1px solid black;
+        padding: 5px;
+        font-size: 15px;
+      }
+    }
+  }
+}
